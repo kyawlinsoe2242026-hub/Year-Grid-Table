@@ -242,6 +242,7 @@ class YearGrid(
         const val COLS = 134
         const val CW = 90f
         const val CH = 60f
+        const val ROW_HEADER_W = 50f
     }
 
     data class Stroke(val color: Int, val points: MutableList<PointF>)
